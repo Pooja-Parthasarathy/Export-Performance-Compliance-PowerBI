@@ -3,7 +3,7 @@
 ## 📌 Project Overview
 An interactive **Power BI** analytics project designed to monitor **Export Performance** and **EPCG (Export Promotion Capital Goods) Compliance**. Using structured Excel datasets, Power Query transformations, and DAX measures, these dashboards track export revenue, shipment performance, duty-saved utilization, and Export Obligation (EO) fulfillment status.
 
-> 🔗 **Companion SQL Repository:** Explore the SQL database modeling, KPI queries, and SQL-connected dashboard in [Export-Performance-Compliance-SQL](https://github.com/Pooja-Parthasarathy/Export-Performance-Compliance-SQL).
+> 🔗 **Related SQL Repository:** Explore the SQL database modeling, KPI queries, and SQL-connected dashboard in [Export-Performance-Compliance-SQL](https://github.com/Pooja-Parthasarathy/Export-Performance-Compliance-SQL).
 
 ---
 
