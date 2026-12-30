@@ -21,18 +21,22 @@ An interactive **Power BI** analytics project designed to monitor **Export Perfo
 
 | # | Dashboard File | Focus Area & Key Insights |
 | :--- | :--- | :--- |
-| 1 | `[Dashboard_1.pbix]` | Export Performance Overview – Total export value, shipment volume & trends |
-| 2 | `[Dashboard_2.pbix]` | EPCG License & Duty-Saved Tracking – Export Obligation (EO) targets vs. achieved |
-| 3 | `[Dashboard_3.pbix]` | Compliance & Risk Monitoring – Pending obligations, deadlines & compliance status |
-| 4 | `[Dashboard_4.pbix]` | Market / Country & Product Breakdown – Top export destinations & categories |
-| 5 | `[Dashboard_5.pbix]` | Logistics & Operational Efficiency – Shipment timelines & fulfillment tracking |
+| 1 | `[Dashboard_1.pbix]` | Executive Export Performance Overview – Total Export Value (INR), Shipment Volume & Trends |
+| 2 | `[Dashboard_2.pbix]` | EPCG License & Duty-Saved Analysis – Duty Saved vs. EO Required, Completed & Pending |
+| 3 | `[Dashboard_3.pbix]` | Compliance & Deadline Risk Monitoring – Pending EO Status, License Status (Active/Expired/Closed) & Deadlines |
+| 4 | `[Dashboard_4.pbix]` | Market & Industry Insights – Top Destination Countries (USA, Germany, UAE, UK, etc.), Indian States & Product Categories |
+| 5 | `[Dashboard_5.pbix]` | Company-Level Performance & Drill-Down – Top Exporters, Industry Breakdown & Shipping Bill Tracking |
 
 ---
-
 ## 📁 Source Datasets (`Excel/`)
-1. **`[Excel_File_1.xlsx]`** – [Brief description, e.g., Export shipment & invoice records]
-2. **`[Excel_File_2.xlsx]`** – [Brief description, e.g., EPCG license & export obligation details]
-3. **`[Excel_File_3.xlsx]`** – [Brief description, e.g., Product, customer, or country reference data]
+
+| File / Sheet | Records | Key Columns & Description |
+| :--- | :--- | :--- |
+| **`Company_Master.xlsx`** | 500 rows | Company profiles (`Company_ID`, `Company_Name`, `Industry`, `State`, `Registration_Date`, `EPCG_License_No`, `License_Status` – Active/Expired/Closed) |
+| **`EO_Obligations.xlsx`** | 1,000 rows | EPCG license obligations (`EO_ID`, `Company_ID`, `EPCG_License_No`, `Import_Date`, `Duty_Saved`, `EO_Required`, `EO_Completed`, `EO_Pending`, `EO_Deadline`, `EO_Status` – Completed/Pending) |
+| **`Export_Transactions.xlsx`** | 1,500 rows | Export shipments (`Transaction_ID`, `EO_ID`, `Company_ID`, `Export_Date`, `Shipping_Bill_No`, `Destination_Country`, `Product_Category`, `Export_Value_INR`, `Shipment_Status`) |
+
+*(Data model relationships connect via `Company_ID` and `EO_ID`.)*
 
 ---
 
