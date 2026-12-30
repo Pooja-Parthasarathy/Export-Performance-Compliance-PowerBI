@@ -46,15 +46,11 @@ An interactive **Power BI** analytics project designed to monitor **Export Perfo
 ---
 
 ## 🖼️ Dashboard Previews (`Screenshots/`)
-*(Replace the filenames below with your exact screenshot names in `Screenshots/` and remove the `<!--` and `-->` tags so the images appear directly on this page)*
-
-<!--
-![Dashboard 1](Screenshots/screenshot1.png)
-![Dashboard 2](Screenshots/screenshot2.png)
-![Dashboard 3](Screenshots/screenshot3.png)
-![Dashboard 4](Screenshots/screenshot4.png)
-![Dashboard 5](Screenshots/screenshot5.png)
--->
+<img width="1357" height="734" alt="Executive Overview png" src="https://github.com/user-attachments/assets/ef0fe3c7-448c-4c6e-aa5c-e8f5ec2c6862" />
+<img width="1360" height="734" alt="Export Performance Analysis png" src="https://github.com/user-attachments/assets/c4eb1393-409d-44b9-89c6-f787c253d13e" />
+<img width="1360" height="732" alt="EO   Compliance Monitoring png" src="https://github.com/user-attachments/assets/6dea7f7e-7024-4345-b03f-589ceaa46333" />
+<img width="1360" height="733" alt="Detailed Analysis   Drill-through png" src="https://github.com/user-attachments/assets/03c0b3bd-2c3b-4798-95b3-6e7c79315eaf" />
+<img width="1360" height="731" alt="Interactive Reporting png" src="https://github.com/user-attachments/assets/32612208-3086-4daf-9065-3f48acbd562f" />
 
 ---
 
